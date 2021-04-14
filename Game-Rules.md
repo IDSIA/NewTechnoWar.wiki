@@ -10,3 +10,4 @@ This is a summary of the game rules that are currently implemented in the curren
    * [[ Action ​Move ]]
    * [[ Action Attack ]]
    * [[ Response ]]
+* [[ Game Board ]]
