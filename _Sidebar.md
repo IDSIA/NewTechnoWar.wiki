@@ -8,6 +8,7 @@
    * [[ Action ​Move ]]
    * [[ Action Attack ]]
    * [[ Response ]]
+* [[ Game Board ]]
 
 # [[ Configuration Files ]]
 * [[ Configuration File Format ]]
