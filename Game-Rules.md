@@ -1,5 +1,6 @@
 This is a summary of the game rules that are currently implemented in the current version of the game.
 
+
 ## Players
 
 We have two players: 
@@ -15,6 +16,7 @@ We have two players:
    * It has an higher chance to hit at the end of a match.
    * Depending on the scenario, it has less units and they start hidden.
    * Its tactic is to be *passive*.
+
 
 ## Game Structure
 
@@ -34,7 +36,9 @@ For each Turn:​
         Reset all the STAT to their default​
 ```
 
+
 ## Game status
+
 
 ### Turn parameters​
 
@@ -45,7 +49,8 @@ The parameters that depends on the turn are the following:
 * `ATK INT` (Intelligence Attack, for **red**):​ Simulates the knowledge of attackers and grant an initial bonus​. Values go from 6 to 4​.
 * `DEF INT` (Intelligence Defense, for **blue**):​ Simulates the knowledge of defenders and grant a final bonus​. Values go from 0 to 4​.
 
-### Unit
+
+### Units
 
 A unit is an `infantry` or a `vehicle​``.
 
@@ -60,5 +65,32 @@ A unit is an `infantry` or a `vehicle​``.
 ​* *Vehicle*
    * Composed by 1 vehicle​;
    * Has only 1 HP​;
-   * Only Cannon and Anti-Tank can do damage (invulnerable to other weapons)​;
+   * Only `Cannon` and `Anti-Tank` weapons can damage it (invulnerable to other weapons)​;
    * Can transport units​.
+
+
+### Unit equipment
+
+Each unit has the following parameters:
+
+* **MOVE**: distance covered in a turn​.
+* *LOAD**: reduce distance because of equipment​.
+* **AMMO**: map of ammunition per weapon​.
+* **ATK**:​ a value for normal attack and another for response attack, based on the weapons available.
+* **DEF**: Defensive capability that can change the behavior of the weapons (i.e. some weapons like the `Anti-Tank` can ignore armor ).
+* **DICES**: number of dices to throw ​to mark an hit (depends on the used weapon).
+
+
+### Unit status (STAT)​
+
+Bonus or Malus given by the situation of a unit​. The status is changed only by an action or by the end of the turn. It reset to **NONE** after a turn update.
+
+* **NONE​** (+0​) Default status at the beginning of turn​.
+* **HIDDEN​** (+0​) The unit cannot be a target; until the unit activate with a Pass, the status at the next turn is still **HIDDEN​**.
+* **IN MOTION​** (+3​) Unit already moved in the turn​.
+* **UPSTAIRS​** (+3​) Unit is in upper floor of building​ (scenario specific)​.
+* **UNDER FIRE​** (-1​) Unit was attacked in the turn​
+* **CUT OFF​** (+3​) Units is far from another ally unit (4 hexagons)​.
+
+
+### Unit terrain (TER)​
