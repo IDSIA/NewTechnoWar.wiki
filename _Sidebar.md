@@ -10,7 +10,7 @@
 # [[ Configuration Files ]]
 * [[ Configuration File Format ]]
 * [[ Configuration Folder Structure ]]
-* [[ Configuration Template ]]
+* [[ Configuration Templates ]]
 
 # [[ Guide for Web UI ]]
 * [[ Browser Compatibility ]]
