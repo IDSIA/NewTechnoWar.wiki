@@ -6,3 +6,10 @@
 * [[ MatchManager class state machine ]]
 * [[ Players and Agents ]]
 * [[ Example: play a match ]]
+
+# [[ Guide for Web UI ]]
+* [[ Browser Compatibility ]]
+* [[ Lobby ]]
+* [[ Players ]]
+* [[ Gameboard ]]
+* [[ Interactivity ]]
