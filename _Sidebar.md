@@ -3,6 +3,10 @@
 * [[ Match Structure ]]
 * [[ Game Status ]]
 * [[ Activations ]]
+   * [[ Action Pass ]]
+   * [[ Action ​Move ]]
+   * [[ Action Attack ]]
+   * [[ Response ]]
 
 # [[ Configuration Files ]]
 * [[ Configuration File Format ]]
