@@ -1,0 +1,8 @@
+# [[ Guide for Developers ]]
+* [[ Technologies ]]
+* [[ Folder structures]]
+* [[ Execution ]]
+* [[ GameManager utility class ]]
+* [[ MatchManager class state machine ]]
+* [[ Players and Agents ]]
+* [[ Example: play a match ]]
