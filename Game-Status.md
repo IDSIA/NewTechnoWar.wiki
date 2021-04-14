@@ -63,3 +63,6 @@ Each hexagon *can* support multiple type of terrains (i.e.: road in forest)​. 
 * **Wooden Building​** TER: 5, move INF:​ 1,00​, move VEI: 1,00​ ​
 * **Concrete Building​** TER: 8, move INF:​ 1,00, move VEI:​ 1,00​ ​
 
+
+
+See the [[ Configuration Files ]] page for a more detailed description of the internal mechanics available.
