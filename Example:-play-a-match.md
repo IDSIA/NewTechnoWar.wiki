@@ -1,6 +1,6 @@
 ## Configuration files
 
-Please refer to the [[configuration]] page for this part.
+Please refer to the [[Configuration Files]] page for this part.
 
 ## Scenario
 
