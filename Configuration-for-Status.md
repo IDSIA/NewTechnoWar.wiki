@@ -2,7 +2,7 @@ This configuration file defines the properties of the types of status of a figur
 
 These configuration are tightly linked with the game mechanics and it is hard to configure a new status without writing some code to implement it.
 
-Example: [``](/IDSIA/NewTechnoWar/blob/master/code/config/status/basic.statuses.yaml)
+Example: [`basic.statuses.yaml`](/IDSIA/NewTechnoWar/blob/master/code/config/status/basic.statuses.yaml)
 
 ```yaml
 status:
