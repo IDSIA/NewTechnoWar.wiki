@@ -5,3 +5,7 @@ This is a summary of the game rules that are currently implemented in the curren
 * [[ Match Structure ]]
 * [[ Game Status ]]
 * [[ Activations ]]
+   * [[ Action Pass ]]
+   * [[ Action ​Move ]]
+   * [[ Action Attack ]]
+   * [[ Response ]]
