@@ -7,6 +7,8 @@
 * [[ Players and Agents ]]
 * [[ Example: play a match ]]
 
+# [[ Configuration Files ]]
+
 # [[ Guide for Web UI ]]
 * [[ Browser Compatibility ]]
 * [[ Lobby ]]
