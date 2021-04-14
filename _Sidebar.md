@@ -1,6 +1,6 @@
 # [[ Game Rules ]]
 * [[ Rules Players ]]
-* [[ Game Structure ]]
+* [[ Match Structure ]]
 * [[ Game Status ]]
 
 # [[ Configuration Files ]]
