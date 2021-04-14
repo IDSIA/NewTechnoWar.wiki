@@ -4,7 +4,7 @@ A *match* is defined as following:
 * In each turn the players activate all their units once and they can respond with their units at maximum once. First goes red player, then blue player.
 * When all the figures are activated, the match goes to the next turn and the unit status is reset.
 
-TODO
+<img src="https://raw.githubusercontent.com/IDSIA/NewTechnoWar/dev/docs/states.png" alt="Game state-machine" width="400" />
 
 The figure above shows the state transition diagram of the [`MatchManager`](/IDSIA/NewTechnoWar/master/code/agents/matchmanager.py#L37) class. This class has the main purpose of manage a whole match. The structure of the match is decomposed into a state machine.
 
