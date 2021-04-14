@@ -1,0 +1,1 @@
+In this folder are structured and collected a number of [`YAML`](https://yaml.org/) files. This format was chosen since it is easy to write and simple to understand by humans that does not have the knowledge of a computer scientist.
