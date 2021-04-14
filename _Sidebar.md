@@ -1,6 +1,6 @@
 # [[ Guide for Developers ]]
 * [[ Technologies ]]
-* [[ Folder structures]]
+* [[ Folder structure ]]
 * [[ Execution ]]
 * [[ GameManager utility class ]]
 * [[ MatchManager class state machine ]]
