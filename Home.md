@@ -1,7 +1,7 @@
-# [[ Game Rules ]]
+* [[ Game Rules ]]
 
-# [[ Configuration Files ]]
+* [[ Configuration Files ]]
 
-# [[ Guide for Developers ]]
+* [[ Guide for Developers ]]
 
-# [[ Guide for Web UI ]]
+* [[ Guide for Web UI ]]
