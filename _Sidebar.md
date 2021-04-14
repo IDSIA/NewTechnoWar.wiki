@@ -1,3 +1,5 @@
+# [[ Game Rules ]]
+
 # [[ Configuration Files ]]
 * [[ Configuration File Format ]]
 * [[ Configuration Folder Structure ]]
