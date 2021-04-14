@@ -11,6 +11,12 @@
 * [[ Configuration File Format ]]
 * [[ Configuration Folder Structure ]]
 * [[ Configuration Templates ]]
+  * [[ Configuration for Terrains ]]
+  * [[ Configuration for Maps ]]
+  * [[ Configuration for Weapons ]]
+  * [[ Configuration for Status ]]
+  * [[ Configuration for Figures ]]
+  * [[ Configuration for Scenarios ]]
 
 # [[ Guide for Web UI ]]
 * [[ Browser Compatibility ]]
