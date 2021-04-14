@@ -94,3 +94,14 @@ Bonus or Malus given by the situation of a unit​. The status is changed only b
 
 
 ### Unit terrain (TER)​
+
+Each hexagon *can* support multiple type of terrains (i.e.: road in forest)​. The type of terrain in the hexagon of a unit has an influence on the movement and the `TER` value of a unit​.
+
+​* **Open ground​** TER: 0, move INF: 1,00​, move VEI: 1,00​
+* **Road**​ TER: 0, move INF: 0,75​, move VEI: 0,75​, Bonus movement if always on road​
+* **City​** TER: 0, move INF:​ 1,00, move VEI:​ 6,00​, Vehicles move only by 1 hexagon​
+* **Isolated Tree Cover​** TER: 2​, move INF: 1,00​, move VEI: 1,00​
+* **Forest​** TER: 4​, move INF: 1,00​, move VEI: **Inf**,​ Stops vehicles, unless on a road​
+* **Wooden Building​** TER: 5, move INF:​ 1,00​, move VEI: 1,00​ ​
+* **Concrete Building​** TER: 8, move INF:​ 1,00, move VEI:​ 1,00​ ​
+
