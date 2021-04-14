@@ -10,7 +10,7 @@ The parameters that depends on the turn are the following:
 
 ### Units
 
-A unit is an `infantry` or a `vehicle​``.
+A unit is an `infantry` or a `vehicle​`.
 
 * *Infantry*
    * Is composed by 4 "soldiers";
