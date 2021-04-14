@@ -2,6 +2,7 @@
 * [[ Rules Players ]]
 * [[ Match Structure ]]
 * [[ Game Status ]]
+* [[ Activations ]]
 
 # [[ Configuration Files ]]
 * [[ Configuration File Format ]]
