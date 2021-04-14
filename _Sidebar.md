@@ -8,6 +8,7 @@
 * [[ Example: play a match ]]
 
 # [[ Configuration Files ]]
+[[ Template Mechanism]]
 
 # [[ Guide for Web UI ]]
 * [[ Browser Compatibility ]]
