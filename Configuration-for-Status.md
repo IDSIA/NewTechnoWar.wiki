@@ -12,7 +12,7 @@ This specifies that in this configuration files are contained definitions for th
 ```yaml
   HIDDEN:
 ```
-This is the internal name of this type of terrain. It is common to have it in capital letter with underscores instead of spaces.
+This is the internal name of this type of status. It is common to have it in capital letter with underscores instead of spaces.
 
 ```yaml
     name: 'Hidden'
