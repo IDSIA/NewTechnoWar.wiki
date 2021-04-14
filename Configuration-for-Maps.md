@@ -38,7 +38,7 @@ It is possible to assign a default type of terrain for all the hexagon in a map.
         - line: [ 15, 27, 21, 24 ]
         - line: [ 20, 25, 21, 25 ]
 ```
-Under the `terrain` keyword are defined the different kind of terrains for particular hexagons. The name of the terrains, in this case `TREE` and `ROAD`, are the names defined the file described in [[ Configuration File Terrain ]].
+Under the `terrain` keyword are defined the different kind of terrains for particular hexagons. The name of the terrains, in this case `TREE` and `ROAD`, are the names defined the file described in [[ Configuration File Terrains ]].
 
 To simplify the coloring of the map, we have two utility functions:
 
