@@ -2,6 +2,7 @@
 * [[ Rules Players ]]
 * [[ Match Structure ]]
 * [[ Game Status ]]
+* [[ Line of Fire (LOF) and Line of Sight (LOS)​ ]]
 * [[ Activations ]]
    * [[ Action Pass ]]
    * [[ Action ​Move ]]
