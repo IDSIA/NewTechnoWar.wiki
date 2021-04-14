@@ -40,7 +40,25 @@ For each Turn:​
 
 The parameters that depends on the turn are the following:
 
-* `Turn: goes from 1 to 12​.
+* `Turn`: goes from 1 to 12​.
 * `End` (Endurance):​ Simulates the troop fatigue​. Values go from 0 t0 3.
 * `ATK INT` (Intelligence Attack, for **red**):​ Simulates the knowledge of attackers and grant an initial bonus​. Values go from 6 to 4​.
 * `DEF INT` (Intelligence Defense, for **blue**):​ Simulates the knowledge of defenders and grant a final bonus​. Values go from 0 to 4​.
+
+### Unit
+
+A unit is an `infantry` or a `vehicle​``.
+
+* *Infantry*
+   * Is composed by 4 "soldiers";
+   * Each soldier has 1 HP;
+   * Each soldier has 1 `Assault Rifle` + 1 of [`Machine Gun`, `Anti-Tank`, `Mortar`, `Grenade`]​;
+   * If a soldier dies, the unit loose the special weapon he was using​;
+   * Has up to 4HP max​;
+   * Has up to a total of 5 weapons​.
+
+​* *Vehicle*
+   * Composed by 1 vehicle​;
+   * Has only 1 HP​;
+   * Only Cannon and Anti-Tank can do damage (invulnerable to other weapons)​;
+   * Can transport units​.
