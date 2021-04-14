@@ -12,7 +12,7 @@ This specifies that in this configuration files are contained definitions for th
 ```
 This is the internal name associated with this figure. This name can be used as a reference from other configuration file.
 
-If the name of the weapon is `template`, then this figure will be the *generic template* for all the other weapons.
+If the name of the figure is `template`, then this figure will be the *generic template* for all the other figures.
 
 ```yaml
     type: vehicle
