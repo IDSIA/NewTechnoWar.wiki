@@ -1,12 +1,3 @@
-# [[ Guide for Developers ]]
-* [[ Technologies ]]
-* [[ Folder structure ]]
-* [[ Execution ]]
-* [[ GameManager utility class ]]
-* [[ MatchManager class state machine ]]
-* [[ Players and Agents ]]
-* [[ Example: play a match ]]
-
 # [[ Configuration Files ]]
 * [[ Configuration File Format ]]
 * [[ Configuration Folder Structure ]]
@@ -17,6 +8,15 @@
   * [[ Configuration for Status ]]
   * [[ Configuration for Figures ]]
   * [[ Configuration for Scenarios ]]
+
+# [[ Guide for Developers ]]
+* [[ Technologies ]]
+* [[ Folder structure ]]
+* [[ Execution ]]
+* [[ GameManager utility class ]]
+* [[ MatchManager class state machine ]]
+* [[ Players and Agents ]]
+* [[ Example: play a match ]]
 
 # [[ Guide for Web UI ]]
 * [[ Browser Compatibility ]]
