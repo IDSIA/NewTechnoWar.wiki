@@ -105,3 +105,20 @@ Each hexagon *can* support multiple type of terrains (i.e.: road in forest)​. 
 * **Wooden Building​** TER: 5, move INF:​ 1,00​, move VEI: 1,00​ ​
 * **Concrete Building​** TER: 8, move INF:​ 1,00, move VEI:​ 1,00​ ​
 
+
+## Line-of-Fire (LOF) and Line-of-Sight (LOS)​
+
+The LOF and LOS are a line between two units composed by hexagons​. These lines can be free or obstructed by an obstacle. The first hexagon (*attacker unit*) and last hexagon (*target*) are never considered obstructed​.
+
+There are attacks that require LOS and other LOS: a **direct** attack (most weapons) require LOF: the attacker need to see the target; a **curved** (i.e. the `Mortar`)attack require LOS: at leaste one ally unit must be able to see the target​.
+
+​If one hexagon contains an obstruction, the LOF/LOS is invalid​. These are:​
+
+* An hexagon with a **Forest** (not the edge of the forest)​
+* An hexagon with a **Building​**
+* An hexagon with an **Armoured​** unit (behicles)
+* An hexagon targeted with a **Smoke Grenade**
+
+See the [[ Configuration Files ]] page for a more detailed description of the internal mechanics available.
+
+## Activations
