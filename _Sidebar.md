@@ -1,4 +1,7 @@
 # [[ Game Rules ]]
+* [[ Rules Players ]]
+* [[ Game Structure ]]
+* [[ Game Status ]]
 
 # [[ Configuration Files ]]
 * [[ Configuration File Format ]]
