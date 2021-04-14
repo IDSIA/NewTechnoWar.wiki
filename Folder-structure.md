@@ -4,7 +4,7 @@ In the root folder there are the files used to build the **Docker** images.
 
 All documentation files, like this document, and the source files needed to generate the *LaTeX* -based documents (same content of this wiki, probable not updated) are stored in the `docs` folder.
 	
-The folder `code` contains all the source code of the software. This folder is structured as a Python package. In the file `requirements.txt` it is possible to find a list of all the libraries and packages required to use this software. The code is structured as following:
+The folder `code` contains all the source code of the software. This folder is structured as a Python package. In the file [requirements.txt](/IDSIA/NewTechnoWar/blob/master/code/requirements.txt) it is possible to find a list of all the libraries and packages required to use this software. The code is structured as following:
 
 * `agents` package contains everything related to the agents;
 * `config` is a folder that contains the configuration files used by the latest version of the game;
