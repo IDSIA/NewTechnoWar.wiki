@@ -8,8 +8,9 @@
 * [[ Example: play a match ]]
 
 # [[ Configuration Files ]]
-[[ Configuration File Format ]]
-[[ Template Mechanism]]
+* [[ Configuration File Format ]]
+* [[ Configuration Folder Structure ]]
+* [[ Template Mechanism]]
 
 # [[ Guide for Web UI ]]
 * [[ Browser Compatibility ]]
