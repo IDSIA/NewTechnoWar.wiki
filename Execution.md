@@ -27,7 +27,7 @@ python main.py
 There are different ways to run the GUI program. The simplest way is to execute the [run.py](/IDSIA/NewTechnoWar/blob/master/code/web/run.py) script:
 
 ```shell
-python run.py
+python web/run.py
 ```
 or
 
