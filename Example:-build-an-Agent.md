@@ -53,7 +53,21 @@ Check the implementation of this method for the [MLAgent](/IDSIA/NewTechnoWar/bl
 
 * [`chooseResponse(board, state)`](/IDSIA/NewTechnoWar/blob/master/code/agents/interface.py#L83)
 
-This method is practically the same as `chooseAction(board, state)`, nut it will be called for the [[Response]].
+This method is practically the same as `chooseAction(board, state)`, but it will be called for a [[Response]].
+
+As an example, in the [MLAgent](/IDSIA/NewTechnoWar/blob/c245f7a62524f6429aac3b019ca752391ce5da4b/code/agents/ml/simple.py#L16) the method is implemented exactly as the `chooseAction()` but on a different set of "actions":
+
+```python
+all_actions = []
+
+for figure in state.getFiguresCanBeActivated(self.team):
+    actions = [self.gm.actionPassResponse(self.team)] + \
+               self.gm.buildResponses(board, state, figure)
+
+    all_actions += actions
+```
+
+Check the implementation of this method for the [MLAgent](/IDSIA/NewTechnoWar/blob/master/code/agents/ml/simple.py#L175) as an example and compare it with the [chooseresponse()](/IDSIA/NewTechnoWar/blob/master/code/agents/ml/simple.py#L16) to compare the difference and similarities.
 
 
 
