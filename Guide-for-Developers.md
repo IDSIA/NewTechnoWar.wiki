@@ -7,3 +7,4 @@ Although the majority of the code is covered by comments and follows a descripti
 * [[ MatchManager class state machine ]]
 * [[ Players and Agents ]]
 * [[ Example: play a match ]]
+* [[ Example: build an Agent ]]
