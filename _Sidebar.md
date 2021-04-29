@@ -29,6 +29,7 @@
 * [[ MatchManager class state machine ]]
 * [[ Players and Agents ]]
 * [[ Example: play a match ]]
+* [[ Example: build an Agent ]]
 
 # [[ Guide for Web UI ]]
 * [[ Browser Compatibility ]]
