@@ -122,7 +122,7 @@ state.choose(self.team, color)
 Check the implementation of this method for the [GreedyAgent](/IDSIA/NewTechnoWar/blob/master/code/agents/adversarial/greedy.py#L269) as an example.
 
 
-## Best practices
+# Best practices
 
 
 ## Avoid state pollution
