@@ -4,7 +4,7 @@ These methods that need to be implemented are the following four.
 
 
 
-## Choose the next Action
+# Choose the next Action
 
 * [`chooseAction(board, state)`](/IDSIA/NewTechnoWar/blob/master/code/agents/interface.py#L73)
 
@@ -49,7 +49,7 @@ if not bestAction:
 Check the implementation of this method for the [MLAgent](/IDSIA/NewTechnoWar/blob/master/code/agents/ml/simple.py#L16) as an example.
 
 
-##  Choose the next Response
+#  Choose the next Response
 
 * [`chooseResponse(board, state)`](/IDSIA/NewTechnoWar/blob/master/code/agents/interface.py#L83)
 
@@ -71,7 +71,7 @@ Check the implementation of this method for the [MLAgent](/IDSIA/NewTechnoWar/bl
 
 
 
-## Initial placing of figures
+# Initial placing of figures
 
 * [`placeFigures(board, state)`](/IDSIA/NewTechnoWar/blob/master/code/agents/interface.py#L93)
 
@@ -103,7 +103,7 @@ Check the implementation of this method for the [GreedyAgent](/IDSIA/NewTechnoWa
 
 
 
-## Choice of initial figures to use
+# Choice of initial figures to use
 
 * [`chooseFigureGroups(board, state)`](/IDSIA/NewTechnoWar/blob/master/code/agents/interface.py#L105)
 
@@ -125,7 +125,7 @@ Check the implementation of this method for the [GreedyAgent](/IDSIA/NewTechnoWa
 ## Best practices
 
 
-### Avoid state pollution
+## Avoid state pollution
 Avoid the polluting the `GameState` object by doing a deepcopy of it:
 
 ```python
@@ -133,7 +133,10 @@ from utils.copy import deepcopy
 
 new_state = deepcopy(state)
 ```
-### Use the internal GameManager
+
+
+
+## Use the internal GameManager
 Use the internal [[GameManager utility class]] to test the result of an action:
 
 ```python
@@ -153,4 +156,43 @@ To build the available actions:
 movements = self.gm.buildMovements(board, state, figure)
 attacks = self.gm.buildAttacks(board, state, figure)
 responses = self.gm.buildResponses(board, state, figure)
+```
+
+
+## Store an agent's history
+
+When one wants to analyze the performance or the behavior of an agent it is useful to keep track and check the history of the actions. The Agent interface offers three methods to store and retrieve the history of actions done by an agent:
+
+* [`register(state, data)`](/IDSIA/NewTechnoWar/blob/c245f7a62524f6429aac3b019ca752391ce5da4b/code/agents/interface.py#L32)
+* [`dataFrameInfo()`](/IDSIA/NewTechnoWar/blob/c245f7a62524f6429aac3b019ca752391ce5da4b/code/agents/interface.py#L42)
+* [`createDataFrame()`](/IDSIA/NewTechnoWar/blob/c245f7a62524f6429aac3b019ca752391ce5da4b/code/agents/interface.py#L64)
+
+Usage is pretty straightforward. When an agent find the best action or response, use the `register()` method:
+
+```python
+...
+self.register(state, [bestAction])
+...
+```
+
+Then to generate the [Pandas' DataFrame](https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.html) of the history, use the `createDataFrame()` method:
+```python
+df = red_agent.createDataFrame()
+```
+
+The basic implementation is very... limited. For this reason many agent implementation build a `store()` method that wraps the `register()` method.
+
+As an example, we can check the implementation of the [AlphaBeta](IDSIA/NewTechnoWar/blob/master/code/agents/adversarial/alphabeta.py#L18) agent:
+
+```python
+def store(self, state: GameState, bestScore: float, bestAction: Action) -> None:
+    data = [bestScore, type(bestAction).__name__, self.maxDepth]
+    self.register(state, data)
+```
+
+Instead of use the raw `data` list, the wrapper takes as arguments some useful information (the score of the best action and the action itself) and build some extra values. To avoid issues with the generation fo the Pandas' DataFrame, the `dataFrameInfo()` method is also extended with the nemae of the additional columns:
+
+```python
+def dataFrameInfo(self) -> List[str]:
+    return super().dataFrameInfo() + ['score', 'action', 'depth']
 ```
