@@ -3,7 +3,7 @@
 The parameters that depends on the turn are the following:
 
 * `Turn`: goes from 1 to 12​.
-* `End` (Endurance):​ Simulates the troop fatigue​. Values go from 0 t0 3.
+* `End` (Endurance):​ Simulates the troop fatigue​. Values go from 0 to 3.
 * `ATK INT` (Intelligence Attack, for **red**):​ Simulates the knowledge of attackers and grant an initial bonus​. Values go from 6 to 4​.
 * `DEF INT` (Intelligence Defense, for **blue**):​ Simulates the knowledge of defenders and grant a final bonus​. Values go from 0 to 4​.
 
